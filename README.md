@@ -69,11 +69,11 @@ Predicted ripple uses the measured output (4.554 V), which gives ΔI = 0.313 A.
 
 **Figure 2: Output voltage over the 5 ms simulation**
 
-![Output voltage full simulation](images/figure4-output-voltage-full-run.png)
+![Output voltage full simulation](images/figure4-output-voltage-startup-22u.webp)
 
 **Figure 3: Zoomed output voltage ripple for the 22 µF baseline**
 
-![Zoomed output voltage ripple](images/figure5-output-ripple-22u.png)
+![Zoomed output voltage ripple](images/figure5-output-ripple-22u-zoom.png)
 
 ### Table 2: Effect of the switch on-time (C = 22 µF, L = 100 µH)
 
@@ -91,17 +91,25 @@ Predicted ripple uses the measured output (4.554 V), which gives ΔI = 0.313 A.
 | 100 µH | 0.755 A | 1.068 A | 0.313 A | 0.313 A | 0.912 A | 0.911 A |
 | 220 µH | 0.840 A | 0.981 A | 0.141 A | 0.142 A | 0.911 A | 0.911 A |
 
-**Figure 4: Inductor current with L = 47 µH**
+**Figure 6: Inductor current during startup with L = 100 µH**
 
-![Inductor current at 47 µH](images/figure6-inductor-current-47u.png)
+![Inductor current startup at 100 µH](images/figure6-inductor-current-startup-100u.png)
 
-**Figure 5: Inductor current with L = 100 µH**
+**Figure 7: Output voltage startup comparison for 10, 22 and 47 µF capacitors**
 
-![Inductor current at 100 µH](images/figure7-inductor-current-100u.png)
+![Output voltage startup capacitor comparison](images/figure7-output-voltage-startup-capacitor-comparison.png)
 
-**Figure 6: Inductor current with L = 220 µH**
+**Figure 8: Steady-state output ripple comparison for 10, 22 and 47 µF capacitors**
 
-![Inductor current at 220 µH](images/figure8-inductor-current-220u.png)
+![Output ripple capacitor comparison](images/figure8-output-ripple-capacitor-comparison.png)
+
+**Figure 9: Inductor current startup comparison for 47, 100 and 220 µH**
+
+![Inductor current startup comparison](images/figure9-inductor-current-startup-comparison.png)
+
+**Figure 10: Zoomed steady-state inductor current for L = 100 µH**
+
+![Zoomed inductor current at 100 µH](images/figure10-inductor-current-zoom-100u.png)
 
 ### Table 4: Efficiency (calculated, see method below)
 
